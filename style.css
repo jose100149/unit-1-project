@@ -7,36 +7,180 @@ div {
 
 img {
   max-width: 80%;
+  max-height: 80%;
+}
+
+img {
+  color: blueviolet;
+  text-shadow: -3px 3px mediumvioletred;
 }
 
 #header {
   background-color: #d4a373;
 }
 
+"/ DO NOT REMOVE/DELETE TEST /"
+
+test {
+  color: darkorange;
+}
+
+
+
+
+html {
+  background-color: black;
+}
+
 h1 {
+  font-size: 30px;
+  font-family: sans-serif;
   color: crimson;
-  font-size: 30px;
-  text-shadow: -3px 2px darkblue;
+  text-shadow: -5px 5px darkblue;
 }
-test{
-color: darkslateblue;
-}
+
 h2 {
-  color: cadetblue;
-  font-size: 30px;
- text-shadow: -5px 5px lightsteelblue;
+  color: #990599;
+  text-shadow: -2.5px 2.5px #310731;
+}
+
+h6 {
+  font-size: 15px;
+  font-family: cursive;
+  color: crimson;
+  text-shadow: -5px 5px darkblue;
+}
+
+p {
+  font-family: ;
+  color: deepskyblue;
+  text-shadow: -5px 5px darkblue;
+}
+
+li {
+  font-family: LifeSavers;
+  color: darkred;
+  text-shadow: -2.5px 2.5px darkblue;
+  padding: 15px;
+  : ;
+}
+
+div {
+  color: plum;
+  background-color: black;
+  text-shadow: -2px 2px deeppink;
+}
+
+summary {
+  color: white;
+  background-color: black;
+  text-size-adjust: 30px;
+}
+
+details {
+  color: white;
+  background-color: black;
+  text-size-adjust: 30px;
+}
+
+h3 {
+  color: darkred;
+  text-shadow: -2px 2px royalblue;
 
 }
-li {
- color:slateblue;
-line-height: 40px;
-  font-size: 20px;
+
+#Dexter_Morgan {
+  background: linear-gradient(to bottom, darkred, black);
+  border: 3px solid dimgrey;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px slategrey;
 }
-html {
-  background-color: white;
+
+#Dexter_Morgan::before {
+  content: "ℹ️.";
+  margin-right: 5px;
 }
-p{
-color: red;
-font-size: 19px;
-  
+
+#Lin-Manuel_Miranda {
+  background: linear-gradient(to bottom, royalblue, darkred);
+  border: 3px solid gold;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px darkgoldenrod;
 }
+
+#Lin-Manuel_Miranda::before {
+  content: "ℹ️.";
+  margin-right: 5px;
+}
+
+#Theodore_Roosevelt {
+  background: linear-gradient(to bottom, orange, blue);
+  border: 3px solid darkorange;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px darkblue;
+}
+
+#Theodore_Roosevelt::before {
+  content: "ℹ️.";
+  margin-right: 5px;
+}
+
+#Thomas_Edison {
+  background: linear-gradient(to bottom, darkred, black);
+  border: 3px solid dimgrey;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px slategrey;
+}
+
+#Thomas_Edison::before {
+  content: "ℹ️.";
+  margin-right: 5px;
+}
+
+.title {
+  background: linear-gradient(to bottom, darkgrey, darkred);
+  border: 3px solid black;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px slategrey
+}
+
+.title2 {
+  background: linear-gradient(to bottom, royalblue, darkred);
+  border: 3px solid gold;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px darkgoldenrod
+}
+
+.title3 {
+  background: linear-gradient(to bottom, darkgrey, darkred);
+  border: 3px solid black;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px slategrey
+}
+
+.title4 {
+  background: linear-gradient(to bottom, darkgrey, darkred);
+  border: 3px solid black;
+  padding: 11px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 1px slategrey
+}
+"/#exciting { /"
+  "/background: linear-gradient(to bottom, #ffe8d4, #f69d3c);/""
+  "/border: 1px solid dimgrey;/"
+  "/padding: 10px;/"
+  "/border-radius: 10px;/"
+  "/box-shadow: 2px 2px 1px black;/"
+"/}/"
+
+"/#exciting::before {/"
+  "/content: "ℹ️";/"
+  "/margin-right: 5px;/"
+"/}"/
